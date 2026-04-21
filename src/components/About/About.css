@@ -1,0 +1,201 @@
+
+.about {
+  padding: 50px 8%;
+  background: #020617;
+  color: white;
+}
+
+.about-title {
+  position: relative;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.about-title h1 {
+  font-size: 42px;
+  font-weight: 600;
+}
+
+.about-sections {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+
+.about-left img {
+  width: 320px;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.2);
+}
+
+
+.about-right {
+  flex: 1;
+}
+
+.about-para p {
+  font-size: 17px;
+  color: #cbd5f5;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+.about-skills {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.about-skill {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.about-skill p {
+  min-width: 120px;
+  font-size: 15px;
+}
+
+.about-skill hr {
+  border: none;
+  height: 6px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #38bdf8, #6366f1);
+}
+
+.about-achievements {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 70px;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.about-achievement {
+  text-align: center;
+}
+
+.about-achievement h1 {
+  font-size: 36px;
+  background: linear-gradient(90deg, #38bdf8, #6366f1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.about-achievement p {
+  font-size: 14px;
+  color: #cbd5f5;
+  margin-top: 5px;
+}
+
+.about-achievements hr {
+  height: 50px;
+  width: 1px;
+  border: none;
+  background: #334155;
+}
+
+
+@media (max-width: 900px) {
+
+  .about-sections {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-left img {
+    width: 260px;
+  }
+
+  .about-skill {
+    justify-content: center;
+  }
+
+  .about-skill p {
+    min-width: auto;
+  }
+
+  .about-achievements hr {
+    display: none;
+  }
+}
+
+
+@media (max-width: 480px) {
+
+  .about {
+    padding: 30px 5%;
+  }
+
+  .about-title h1 {
+    font-size: 30px;
+  }
+
+  .about-left img {
+    width: 200px;
+  }
+
+  .about-para p {
+    font-size: 14px;
+  }
+
+  .about-achievement h1 {
+    font-size: 28px;
+  }
+
+  .about-achievement p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .hero-action {
+    width: 100%;
+    align-items: center;
+  }
+
+  .hero-connect,
+  .hero-resume {
+    width: 100%;
+  }
+
+  .anchor-link {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 12px 0; 
+  }
+
+}
+
+.hero-connect,
+.hero-resume {
+  max-width: 250px;
+}
+@media (max-width: 480px) {
+
+  .hero-action {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-connect,
+  .hero-resume {
+    width: auto; 
+  }
+
+  .anchor-link {
+    display: inline-block;
+    width: auto; 
+    padding: 8px 18px; 
+    font-size: 14px;
+  }
+
+}

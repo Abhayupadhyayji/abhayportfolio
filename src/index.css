@@ -1,0 +1,21 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+body{
+  height: 100vh;
+  /* background: #161513; */
+  color: white;
+  font-family: 'Times New Roman', Times, serif;
+}
+html, body {
+  background: #020617;
+}
+.simple-line {
+  width: 80%;
+  height: 1px;
+  background-color: rgba(255,255,255,0.2);
+  margin: 15px auto;
+
+  background-clip: content-box;
+}
